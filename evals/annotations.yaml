@@ -1,0 +1,59 @@
+# Hand-annotated meaning of every criterion in corpus/trials, used two ways:
+#  1. to score the compiler (does its output match the annotation?), and
+#  2. by trialmatch.reference to label synthetic patients from their ground-truth facts.
+# Fields: kind, subject, op, low, high, window_days, min_duration_days (omitted = null).
+NCT90000001:
+  - {kind: age, op: between, low: 18, high: 75}
+  - {kind: condition, subject: type 2 diabetes, op: present}
+  - {kind: lab, subject: hba1c, op: between, low: 7.0, high: 10.5, window_days: 90}
+  - {kind: medication, subject: metformin, op: current, min_duration_days: 90}
+  - {kind: lab, subject: egfr, op: ">=", low: 45, window_days: 180}
+  - {kind: condition, subject: type 1 diabetes, op: present}
+  - {kind: medication, subject: insulin, op: current}
+  - {kind: medication, subject: sglt2 inhibitor, op: within, window_days: 180}
+  - {kind: condition, subject: diabetic ketoacidosis, op: present}
+  - {kind: free_text, subject: pregnant}
+NCT90000002:
+  - {kind: age, op: ">=", low: 18}
+  - {kind: condition, subject: type 2 diabetes, op: present}
+  - {kind: condition, subject: chronic kidney disease stage 3 or 4, op: present}
+  - {kind: lab, subject: egfr, op: between, low: 25, high: 60, window_days: 90}
+  - {kind: lab, subject: uacr, op: ">=", low: 300, window_days: 180}
+  - {kind: lab, subject: potassium, op: ">", low: 5.0, window_days: 30}
+  - {kind: condition, subject: kidney transplant, op: present}
+  - {kind: condition, subject: dialysis, op: present}
+NCT90000003:
+  - {kind: age, op: ">=", low: 40}
+  - {kind: condition, subject: heart failure, op: present}
+  - {kind: lab, subject: lvef, op: "<=", low: 40, window_days: 365}
+  - {kind: lab, subject: ntprobnp, op: ">=", low: 600, window_days: 90}
+  - {kind: free_text, subject: planned cardiac surgery}
+  - {kind: lab, subject: egfr, op: "<", low: 20, window_days: 90}
+  - {kind: free_text, subject: pregnant}
+NCT90000004:
+  - {kind: age, op: between, low: 18, high: 65}
+  - {kind: lab, subject: bmi, op: ">=", low: 30, window_days: 90}
+  - {kind: condition, subject: type 2 diabetes, op: present}
+  - {kind: condition, subject: pancreatitis, op: present}
+  - {kind: free_text, subject: medullary thyroid carcinoma}
+NCT90000005:
+  - {kind: age, op: between, low: 18, high: 80}
+  - {kind: condition, subject: hypertension, op: present}
+  - {kind: lab, subject: sbp, op: ">=", low: 150, window_days: 30}
+  - {kind: medication, subject: thiazide diuretic, op: current}
+  - {kind: lab, subject: egfr, op: "<", low: 40, window_days: 90}
+  - {kind: free_text, subject: pregnant}
+NCT90000006:
+  - {kind: age, op: between, low: 18, high: 75}
+  - {kind: condition, subject: type 2 diabetes, op: present}
+  - {kind: lab, subject: hba1c, op: between, low: 7.5, high: 11.0, window_days: 90}
+  - {kind: medication, subject: insulin, op: current}
+NCT90000007:
+  - {kind: age, op: ">=", low: 40}
+  - {kind: condition, subject: chronic obstructive pulmonary disease, op: present}
+  - {kind: condition, subject: asthma, op: present}
+NCT90000008:
+  - {kind: age, op: ">=", low: 75}
+  - {kind: condition, subject: atrial fibrillation, op: present}
+  - {kind: lab, subject: alt, op: ">", low: 120, window_days: 90}
+  - {kind: free_text, subject: active bleeding}

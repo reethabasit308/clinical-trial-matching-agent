@@ -1,0 +1,10 @@
+{
+  "compiler_field_accuracy": 1.0,
+  "compiler_criterion_exact": 1.0,
+  "criterion_accuracy": 1.0,
+  "unknown_recall": 1.0,
+  "decision_accuracy": 1.0,
+  "screening_precision": 1.0,
+  "screening_recall": 1.0,
+  "retrieval_recall_at_k": 1.0
+}
