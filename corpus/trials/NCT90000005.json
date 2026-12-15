@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT90000005",
+  "title": "Renal denervation for uncontrolled hypertension",
+  "phase": "Phase 3",
+  "status": "recruiting",
+  "conditions": [
+    "hypertension"
+  ],
+  "sex": "all",
+  "summary": "Catheter-based renal denervation versus sham in uncontrolled hypertension despite diuretic therapy.",
+  "sites": [
+    {
+      "name": "Macon Vascular Institute",
+      "x": 70,
+      "y": 63
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age 18 to 80 years",
+      "Diagnosis of hypertension",
+      "Systolic blood pressure \u2265 150 mmHg within the last 30 days",
+      "Current treatment with a thiazide diuretic"
+    ],
+    "exclusion": [
+      "eGFR < 40 mL/min/1.73m2 within the last 90 days",
+      "Pregnant or breastfeeding"
+    ]
+  }
+}

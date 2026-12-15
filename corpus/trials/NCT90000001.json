@@ -1,0 +1,39 @@
+{
+  "nct_id": "NCT90000001",
+  "title": "SGLT2 inhibitor add-on therapy in adults with type 2 diabetes on metformin",
+  "phase": "Phase 3",
+  "status": "recruiting",
+  "conditions": [
+    "type 2 diabetes"
+  ],
+  "sex": "all",
+  "summary": "Randomised add-on study of an SGLT2 inhibitor versus placebo in adults with type 2 diabetes inadequately controlled on metformin, measuring HbA1c change at 26 weeks.",
+  "sites": [
+    {
+      "name": "Atlanta Clinical Research Center",
+      "x": 30,
+      "y": 32
+    },
+    {
+      "name": "Macon Diabetes Institute",
+      "x": 68,
+      "y": 60
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age 18 to 75 years",
+      "Diagnosis of type 2 diabetes",
+      "HbA1c between 7.0% and 10.5% within the last 90 days",
+      "Stable metformin dose for at least 3 months",
+      "eGFR \u2265 45 mL/min/1.73m2 within the last 180 days"
+    ],
+    "exclusion": [
+      "Diagnosis of type 1 diabetes",
+      "Current insulin therapy",
+      "Treatment with an SGLT2 inhibitor in the past 6 months",
+      "History of diabetic ketoacidosis",
+      "Pregnant or breastfeeding"
+    ]
+  }
+}

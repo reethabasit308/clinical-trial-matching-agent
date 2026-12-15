@@ -1,0 +1,4 @@
+Every trial in this directory is synthetic. The NCT-style identifiers
+(NCT9000000x) do not refer to registered studies, and the eligibility
+criteria were written to exercise the matcher. Nothing here describes a real
+study or is guidance for any patient.

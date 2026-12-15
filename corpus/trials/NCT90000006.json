@@ -1,0 +1,28 @@
+{
+  "nct_id": "NCT90000006",
+  "title": "Dual incretin agonist in type 2 diabetes (enrolment complete)",
+  "phase": "Phase 3",
+  "status": "completed",
+  "conditions": [
+    "type 2 diabetes"
+  ],
+  "sex": "all",
+  "summary": "Glycaemic control in type 2 diabetes with a dual incretin agonist. Enrolment is complete.",
+  "sites": [
+    {
+      "name": "Atlanta Clinical Research Center",
+      "x": 30,
+      "y": 32
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age 18 to 75 years",
+      "Diagnosis of type 2 diabetes",
+      "HbA1c between 7.5% and 11.0% within the last 90 days"
+    ],
+    "exclusion": [
+      "Current insulin therapy"
+    ]
+  }
+}

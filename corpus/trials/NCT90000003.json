@@ -1,0 +1,36 @@
+{
+  "nct_id": "NCT90000003",
+  "title": "Remote monitoring in heart failure with reduced ejection fraction",
+  "phase": "Phase 2",
+  "status": "recruiting",
+  "conditions": [
+    "heart failure"
+  ],
+  "sex": "all",
+  "summary": "Implantable pressure sensor guided therapy in chronic heart failure with reduced ejection fraction and elevated natriuretic peptides.",
+  "sites": [
+    {
+      "name": "Savannah Heart Center",
+      "x": 85,
+      "y": 20
+    },
+    {
+      "name": "Atlanta Cardiology Trials Unit",
+      "x": 28,
+      "y": 34
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age \u2265 40 years",
+      "Diagnosis of heart failure",
+      "LVEF \u2264 40% within the last 365 days",
+      "NT-proBNP \u2265 600 pg/mL within the last 90 days"
+    ],
+    "exclusion": [
+      "Planned cardiac surgery within 6 months",
+      "eGFR < 20 mL/min/1.73m2 within the last 90 days",
+      "Pregnant or breastfeeding"
+    ]
+  }
+}

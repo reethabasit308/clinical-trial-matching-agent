@@ -1,0 +1,28 @@
+{
+  "nct_id": "NCT90000008",
+  "title": "Reduced-dose anticoagulation in older adults with atrial fibrillation",
+  "phase": "Phase 4",
+  "status": "recruiting",
+  "conditions": [
+    "atrial fibrillation"
+  ],
+  "sex": "all",
+  "summary": "Stroke prevention with reduced-dose anticoagulation in adults aged 75 and older with atrial fibrillation.",
+  "sites": [
+    {
+      "name": "Atlanta Cardiology Trials Unit",
+      "x": 28,
+      "y": 34
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age \u2265 75 years",
+      "Diagnosis of atrial fibrillation"
+    ],
+    "exclusion": [
+      "ALT > 120 U/L within the last 90 days",
+      "Active bleeding"
+    ]
+  }
+}

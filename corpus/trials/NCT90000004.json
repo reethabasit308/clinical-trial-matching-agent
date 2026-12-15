@@ -1,0 +1,29 @@
+{
+  "nct_id": "NCT90000004",
+  "title": "Weekly GLP-1 receptor agonist for weight management without diabetes",
+  "phase": "Phase 3",
+  "status": "recruiting",
+  "conditions": [
+    "obesity"
+  ],
+  "sex": "all",
+  "summary": "Weight management study of a weekly GLP-1 receptor agonist in adults with obesity who do not have diabetes.",
+  "sites": [
+    {
+      "name": "Atlanta Metabolic Research",
+      "x": 24,
+      "y": 31
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age 18 to 65 years",
+      "BMI \u2265 30 kg/m2 within the last 90 days"
+    ],
+    "exclusion": [
+      "Diagnosis of type 2 diabetes",
+      "History of pancreatitis",
+      "Personal or family history of medullary thyroid carcinoma"
+    ]
+  }
+}

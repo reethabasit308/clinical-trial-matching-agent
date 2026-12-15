@@ -1,0 +1,27 @@
+{
+  "nct_id": "NCT90000007",
+  "title": "Inhaled therapy to prevent COPD exacerbations",
+  "phase": "Phase 3",
+  "status": "recruiting",
+  "conditions": [
+    "chronic obstructive pulmonary disease"
+  ],
+  "sex": "all",
+  "summary": "Exacerbation prevention in moderate to severe COPD.",
+  "sites": [
+    {
+      "name": "Augusta Lung Center",
+      "x": 90,
+      "y": 75
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age \u2265 40 years",
+      "Diagnosis of chronic obstructive pulmonary disease"
+    ],
+    "exclusion": [
+      "Diagnosis of asthma"
+    ]
+  }
+}

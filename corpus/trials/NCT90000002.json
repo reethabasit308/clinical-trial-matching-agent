@@ -1,0 +1,33 @@
+{
+  "nct_id": "NCT90000002",
+  "title": "Non-steroidal mineralocorticoid antagonist in diabetic kidney disease",
+  "phase": "Phase 3",
+  "status": "recruiting",
+  "conditions": [
+    "type 2 diabetes",
+    "chronic kidney disease"
+  ],
+  "sex": "all",
+  "summary": "Kidney outcomes trial in adults with type 2 diabetes and albuminuric chronic kidney disease.",
+  "sites": [
+    {
+      "name": "Atlanta Kidney Research",
+      "x": 26,
+      "y": 28
+    }
+  ],
+  "eligibility": {
+    "inclusion": [
+      "Age \u2265 18 years",
+      "Diagnosis of type 2 diabetes",
+      "Diagnosis of chronic kidney disease stage 3 or 4",
+      "eGFR between 25 and 60 mL/min/1.73m2 within the last 90 days",
+      "UACR \u2265 300 mg/g within the last 180 days"
+    ],
+    "exclusion": [
+      "Potassium > 5.0 mmol/L within the last 30 days",
+      "History of kidney transplant",
+      "Current dialysis"
+    ]
+  }
+}
